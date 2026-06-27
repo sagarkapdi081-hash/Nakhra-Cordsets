@@ -1,0 +1,5 @@
+body{font-family:Arial,sans-serif;background:#111;color:#fff}
+.hero{padding:100px 20px;background:linear-gradient(135deg,#111,#333);text-align:center}
+.hero h1{color:#d4af37;font-size:3rem}
+.card{background:#1f1f1f;color:#fff;border:1px solid #d4af37}
+footer{border-top:2px solid #d4af37}
